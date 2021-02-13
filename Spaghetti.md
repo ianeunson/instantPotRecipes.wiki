@@ -8,8 +8,8 @@
 - 36 Ounces Water, 1 ½ Jars
 - 1 (14.5 Ounce) Can Diced Tomatoes, OR TOMATO SAUCE
 ### Bonus
-- 1 Pound Carrots
-- 1 Pount Celeri
+- 1 Pound Carrots, Diced
+- 1 Pount Celeri, Diced
 
 ## Instructions
 1. Set the Instant Pot to saute' and add the ground beef.  
