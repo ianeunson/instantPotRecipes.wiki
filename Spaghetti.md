@@ -1,13 +1,13 @@
   
-#Instant Pot Spaghetti
-##Ingredients
+# Instant Pot Spaghetti
+## Ingredients
 - 1 Pound Lean Ground Beef, OR ITALIAN SAUSAGE
 - 1/2 Teaspoon EACH Salt, Garlic Powder, Onion Powder, Italian Seasoning, OR MORE TO TASTE
 - 1 Pound Spaghetti Noodles
 - 1 (24 Ounce) Jar Spaghetti Sauce
 - 36 Ounces Water, 1 ½ Jars
 - 1 (14.5 Ounce) Can Diced Tomatoes, OR TOMATO SAUCE
-##Instructions
+## Instructions
 1. Set the Instant Pot to saute' and add the ground beef.  
 2. Add the salt, garlic powder, onion powder, and Italian seasonings.  
 3. Cook the meat and seasonings, breaking the meat up until it's completely browned.  
